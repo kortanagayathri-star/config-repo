@@ -1,0 +1,5 @@
+global:
+message: welcome to microservice environment.
+logging:
+level:
+root: INFO
